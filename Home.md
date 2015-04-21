@@ -11,3 +11,8 @@ MTM is not available on [CRAN](http://cran.r-project.org/) yet. However, it can 
 4. Load `MTM` package: `library(MTM)`
 
 Alternatively, you can download the most recent version as a bundle for [Windows](https://github.com/QuantGen/MTM/archive/master.zip) or [Mac OS / Linux](https://github.com/QuantGen/MTM/archive/master.tar.gz).
+
+
+## Vignette
+
+https://www.dropbox.com/s/5tlr8hotsvcyam4/MTM%20documentation%20V2.docx?dl=0
